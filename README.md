@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Sasmita 👋
+
+## LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/sasmita-khushi)
 
 <!--
 **sasmita-khushi/sasmita-khushi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
